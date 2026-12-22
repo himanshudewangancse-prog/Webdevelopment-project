@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Student registration form and sample student directory">
+  <title>Student Registration</title>
+  <style>
+    :root {
+      color-scheme: light;
+      font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: #111;
+      background: #fff;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    body {
+      margin: 0;
+      padding: 48px 20px;
+    }
+
+    main {
+      width: min(100%, 760px);
+      margin: 0 auto;
+    }
+
+    header {
+      margin-bottom: 28px;
+      text-align: center;
+    }
+
+    header p {
+      margin: 8px 0 0;
+      color: #555;
+    }
+
+    h1,
+    h2 {
+      margin: 0;
+    }
+
+    section {
+      margin-top: 24px;
+      padding: 28px;
+      border: 1px solid #ccc;
+      border-radius: 14px;
+      background: #fff;
+      box-shadow: none;
+    }
+
+    h2 {
+      margin-bottom: 20px;
+      font-size: 1.25rem;
+    }
+
+    .form-grid {
+      display: grid;
+      grid-template-columns: repeat(2, minmax(0, 1fr));
+      gap: 18px;
+    }
+
+    .field {
+      display: grid;
+      gap: 7px;
+    }
+
+    .field label,
+    legend {
+      font-weight: 650;
+    }
+
+    input,
+    select {
+      width: 100%;
+      min-height: 44px;
+      padding: 10px 12px;
+      border: 1px solid #777;
+      border-radius: 8px;
+      background: #fff;
+      color: inherit;
+      font: inherit;
+    }
+
+    input:focus,
+    select:focus {
+      outline: 2px solid #777;
+      border-color: #555;
+    }
+
+    fieldset {
+      grid-column: 1 / -1;
+      margin: 0;
+      padding: 0;
+      border: 0;
+    }
+
+    legend {
+      margin-bottom: 10px;
+    }
+
+    .radio-options {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 18px;
+    }
+
+    .radio-options label {
+      display: inline-flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .radio-options input {
+      width: 18px;
+      min-height: 18px;
+      margin: 0;
+      accent-color: #555;
+    }
+
+    .full-width {
+      grid-column: 1 / -1;
+    }
+
+    button {
+      min-height: 46px;
+      padding: 11px 20px;
+      border: 1px solid #111;
+      border-radius: 8px;
+      background: #111;
+      color: #fff;
+      font: inherit;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    button:hover {
+      background: #333;
+    }
+
+    .table-wrap {
+      overflow-x: auto;
+    }
+
+    table {
+      width: 100%;
+      border-collapse: collapse;
+      text-align: left;
+    }
+
+    caption {
+      padding-bottom: 12px;
+      color: #555;
+      text-align: left;
+    }
+
+    th,
+    td {
+      padding: 12px 14px;
+      border-bottom: 1px solid #ccc;
+    }
+
+    thead {
+      background: #eee;
+    }
+
+    th {
+      font-size: 0.9rem;
+    }
+
+    @media (max-width: 560px) {
+      body {
+        padding: 28px 14px;
+      }
+
+      section {
+        padding: 20px;
+      }
+
+      .form-grid {
+        grid-template-columns: 1fr;
+      }
+    }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>Student Registration</h1>
+      <p>Complete the form to register for a course.</p>
+    </header>
+
+    <section aria-labelledby="registration-heading">
+      <h2 id="registration-heading">Registration form</h2>
+      <form action="#" method="post">
+        <div class="form-grid">
+          <div class="field">
+            <label for="full-name">Full name</label>
+            <input id="full-name" name="fullName" type="text" autocomplete="name" placeholder="Enter your name" required>
+          </div>
+
+          <div class="field">
+            <label for="email">Email address</label>
+            <input id="email" name="email" type="email" autocomplete="email" placeholder="Enter your email" required>
+          </div>
+
+          <div class="field">
+            <label for="phone">Phone number</label>
+            <input id="phone" name="phone" type="tel" autocomplete="tel" placeholder="+91 98765 43210" required>
+          </div>
+
+          <div class="field">
+            <label for="date-of-birth">Date of birth</label>
+            <input id="date-of-birth" name="dateOfBirth" type="date" autocomplete="bday" required>
+          </div>
+
+          <fieldset>
+            <legend>Gender</legend>
+            <div class="radio-options">
+              <label><input name="gender" type="radio" value="female" required> Female</label>
+              <label><input name="gender" type="radio" value="male"> Male</label>
+              <label><input name="gender" type="radio" value="prefer-not-to-say"> Prefer not to say</label>
+            </div>
+          </fieldset>
+
+          <div class="field full-width">
+            <label for="course">Course</label>
+            <select id="course" name="course" required>
+              <option value="" selected disabled>Select a course</option>
+              <option value="computer-science">Computer Science</option>
+              <option value="mba">Master of Business Administration (MBA)</option>
+              <option value="bca">Bachelor of Computer Applications (BCA)</option>
+              <option value="data-science">Data Science</option>
+            </select>
+          </div>
+
+          <div class="full-width">
+            <button type="submit">Submit registration</button>
+          </div>
+        </div>
+      </form>
+    </section>
+
+    <section aria-labelledby="students-heading">
+      <h2 id="students-heading">Registered students</h2>
+      <div class="table-wrap">
+        <table>
+          <caption>Sample student records</caption>
+          <thead>
+            <tr>
+              <th scope="col">Name</th>
+              <th scope="col">ERP</th>
+              <th scope="col">Course</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>Aarav Sharma</td>
+              <td>RU-26-1001</td>
+              <td>Computer Science</td>
+            </tr>
+            <tr>
+              <td>Ananya Patel</td>
+              <td>RU-26-1002</td>
+              <td>Master of Business Administration (MBA)</td>
+            </tr>
+            <tr>
+              <td>Rohan Mehta</td>
+              <td>RU-26-1003</td>
+              <td>Bachelor of Computer Applications (BCA)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+  </main>
+</body>
+</html>
