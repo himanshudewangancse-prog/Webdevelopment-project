@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Simple Calculator</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="calculator">
+    <h1>Simple Calculator</h1>
+
+    <div class="inputs">
+      <label for="number-one">First number</label>
+      <input id="number-one" type="number" step="any" placeholder="Enter a number">
+
+      <label for="number-two">Second number</label>
+      <input id="number-two" type="number" step="any" placeholder="Enter a number">
+    </div>
+
+    <div class="operations" aria-label="Calculator operations">
+      <button type="button" data-operation="add">Add</button>
+      <button type="button" data-operation="subtract">Subtract</button>
+      <button type="button" data-operation="multiply">Multiply</button>
+      <button type="button" data-operation="divide">Divide</button>
+    </div>
+
+    <p id="result" aria-live="polite">Result: —</p>
+  </main>
+</body>
+</html>
