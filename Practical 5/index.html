@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Portfolio website of Himanshu Dewangan, Computer Science and Engineering student.">
+    <title>Himanshu | Portfolio</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header" id="top">
+        <nav class="nav container" aria-label="Main navigation">
+            <a class="brand" href="#home" aria-label="Go to home">
+                <span>H</span> Himanshu
+            </a>
+            <button class="menu-toggle" type="button" aria-label="Open navigation" aria-expanded="false">
+                <span></span><span></span><span></span>
+            </button>
+            <div class="nav-links">
+                <a class="active" href="#home">Home</a>
+                <a href="#about">About</a>
+                <a href="#education">Education</a>
+                <a href="#skills">Skills</a>
+                <a href="#projects">Projects</a>
+                <a href="#contact">Contact</a>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="home">
+            <div class="container hero-grid">
+                <div class="hero-content">
+                    <p class="eyebrow">Hello, I'm</p>
+                    <h1>Himanshu<br><span>Dewangan</span></h1>
+                    <p class="role">Computer Science & Engineering Student</p>
+                    <p class="intro">I enjoy building clean, responsive websites and turning ideas into practical digital experiences.</p>
+                    <div class="hero-actions">
+                        <button class="button primary" id="helloButton" type="button">Say Hello</button>
+                    </div>
+                    <p class="hello-message" id="helloMessage" role="status" aria-live="polite"></p>
+                    <div class="social-links" aria-label="Social profiles">
+                        <a href="https://github.com/himanshudewangancse-prog" target="_blank" rel="noopener" aria-label="GitHub">
+                            <img src="github.png" alt="">
+                        </a>
+                        <a href="https://www.linkedin.com/in/himanshu-dewangan-a97623418" target="_blank" rel="noopener" aria-label="LinkedIn">
+                            <img src="linkedin.png" alt="">
+                        </a>
+                        <a href="https://www.instagram.com/himanshhu.exe" target="_blank" rel="noopener" aria-label="Instagram">
+                            <img src="instagram (1).png" alt="">
+                        </a>
+                    </div>
+                </div>
+                <div class="hero-image">
+                    <div class="image-ring">
+                        <img src="himanshu-dewangan.png" alt="Portrait of Himanshu Dewangan">
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="about">
+            <div class="container about-grid">
+                <div class="section-heading">
+                    <p class="eyebrow">Get to know me</p>
+                    <h2>About <span>Me</span></h2>
+                </div>
+                <div class="about-card">
+                    <p>I am an enthusiastic Computer Science and Engineering student with an interest in web development, problem solving and learning new technologies.</p>
+                    <p>I focus on writing understandable code and creating websites that look good on every device.</p>
+                    <div class="about-stats">
+                        <div><strong>6</strong><span>Months Learning</span></div>
+                        <div><strong>05+</strong><span>Skills</span></div>
+                        <div><strong>07+</strong><span>Projects</span></div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="education">
+            <div class="container">
+                <div class="section-heading centered">
+                    <p class="eyebrow">My Journey</p>
+                    <h2>Education</h2>
+                </div>
+                <div class="timeline">
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <p class="timeline-year">Currently Pursuing · 1st Semester</p>
+                            <h3>Bachelor of Technology</h3>
+                            <p>Computer Science & Engineering · Rungta International Skills University</p>
+                        </div>
+                    </article>
+                    <article class="timeline-item">
+                        <div class="timeline-dot"></div>
+                        <div class="timeline-content">
+                            <p class="timeline-year">Class 12</p>
+                            <h3>Raipur Public School</h3>
+                            <p>Raipur, India</p>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="skills">
+            <div class="container">
+                <div class="section-heading centered">
+                    <p class="eyebrow">What I use</p>
+                    <h2>My <span>Skills</span></h2>
+                </div>
+                <div class="skills-grid">
+                    <article class="skill-card"><span class="skill-number">01</span><h3>HTML</h3><p>Semantic and accessible page structure.</p></article>
+                    <article class="skill-card"><span class="skill-number">02</span><h3>CSS</h3><p>Responsive layouts and modern styling.</p></article>
+                    <article class="skill-card"><span class="skill-number">03</span><h3>JavaScript</h3><p>Interactive features and dynamic behavior.</p></article>
+                    <article class="skill-card"><span class="skill-number">04</span><h3>Python</h3><p>Programming fundamentals and problem solving.</p></article>
+                </div>
+            </div>
+        </section>
+
+        <section class="section" id="projects">
+            <div class="container">
+                <div class="section-heading centered">
+                    <p class="eyebrow">What I've built</p>
+                    <h2>My <span>Projects</span></h2>
+                </div>
+                <div class="project-groups">
+                    <div class="project-group">
+                        <h3>Web Projects</h3>
+                        <div class="project-name-list">
+                            <article class="project-name">Netflix Front Page Replica</article>
+                            <article class="project-name">Portfolio</article>
+                            <article class="project-name">Calculator</article>
+                            <article class="project-name">Glass Card</article>
+                        </div>
+                    </div>
+                    <div class="project-group">
+                        <h3>Python Projects</h3>
+                        <div class="project-name-list">
+                            <article class="project-name">File Handling</article>
+                            <article class="project-name">Inventory Management System</article>
+                            <article class="project-name">Calculator</article>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="section contact" id="contact">
+            <div class="container contact-grid">
+                <div>
+                    <p class="eyebrow">Let's connect</p>
+                    <h2>Have a project<br>in <span>mind?</span></h2>
+                </div>
+                <div class="contact-card">
+                    <p>Interested in working together or want to say hello? Send me a message.</p>
+                    <p class="contact-email">Email: <a href="mailto:himanshudewangan.cse@gmail.com">himanshudewangan.cse@gmail.com</a></p>
+                    <p class="contact-location">Location: India</p>
+                    <a class="button primary" id="emailLink" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=himanshudewangan.cse%40gmail.com&amp;su=Portfolio%20Enquiry&amp;body=Hello%20Himanshu%2C" target="_blank" rel="noopener noreferrer">Send an Email</a>
+                    <div class="contact-socials" aria-label="Connect on social media">
+                        <a class="button secondary" href="https://github.com/himanshudewangancse-prog" target="_blank" rel="noopener noreferrer">
+                            <img src="github.png" alt="">GitHub
+                        </a>
+                        <a class="button secondary" href="https://www.instagram.com/himanshhu.exe" target="_blank" rel="noopener noreferrer">
+                            <img src="instagram (1).png" alt="">Instagram
+                        </a>
+                        <a class="button secondary" href="https://www.linkedin.com/in/himanshu-dewangan-a97623418" target="_blank" rel="noopener noreferrer">
+                            <img src="linkedin.png" alt="">LinkedIn
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container footer-content">
+            <p>&copy; <span id="year"></span> Himanshu Dewangan</p>
+            <a href="#top">Back to top ↑</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
